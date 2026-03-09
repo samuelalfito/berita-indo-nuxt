@@ -1,0 +1,29 @@
+{
+  "name": "berita-indo-nuxt",
+  "version": "1.0.0",
+  "description": "Portal Berita Indonesia - Aplikasi web berita dari berbagai sumber terpercaya",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "nuxt dev",
+    "build": "nuxt build",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare",
+    "lint": "eslint .",
+    "typecheck": "nuxt typecheck"
+  },
+  "dependencies": {
+    "@nuxtjs/tailwindcss": "^6.14.0",
+    "isomorphic-dompurify": "^3.0.0",
+    "nuxt": "^4.3.1"
+  },
+  "devDependencies": {
+    "@nuxt/devtools": "^3.2.1",
+    "@nuxt/eslint-config": "^1.15.1",
+    "@types/node": "latest",
+    "eslint": "^10.0.1",
+    "typescript": "~5.9.3",
+    "vue-tsc": "^3.2.5"
+  }
+}
